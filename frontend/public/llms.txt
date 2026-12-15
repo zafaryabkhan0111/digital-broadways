@@ -1,0 +1,42 @@
+# Digital Broadways
+
+> Digital Broadways is an AI-powered digital solutions agency helping local businesses, startups and growing companies solve real business problems with technology: professional websites, high-converting landing pages, AI automation, custom software, CRM systems and intelligent business solutions. Based in Lucknow, Uttar Pradesh (India), serving clients across India and internationally.
+
+Tagline: Build Smarter. Automate Faster. Grow Better.
+
+Positioning: We don't just build websites — we build digital systems that solve real business problems.
+
+## Three primary offers
+
+- Get More Customers: business websites, landing pages, lead generation systems, conversion optimization, website redesign, enquiry forms and lead capture.
+- Save Time With Automation: AI automation, business workflow automation, CRM integration, lead follow-up automation, AI chatbot development, WhatsApp workflow integration, appointment notifications.
+- Build Your Business System: custom software development, business dashboards, CRM systems, customer management systems, internal business tools, database-driven applications, system integrations.
+
+## Industries served
+
+Healthcare & clinics, real estate, coaching & education, restaurants, retail & e-commerce, and professional services.
+
+## How we work
+
+Discover (understand the business problem) → Strategize (identify the right technology solution) → Build (design, develop, integrate, test) → Launch & Improve (deploy, support, optimize).
+
+## Public pages
+
+- / : Home — problem-based overview of all services and offers.
+- /services : Complete service catalogue. Individual pages under /services/<slug>.
+- /solutions : The three primary offers explained in depth.
+- /industries : Industry-specific solutions. Individual pages under /industries/<slug>.
+- /projects : Demonstration portfolio (clearly labelled demo work).
+- /about : Company, mission and approach.
+- /contact : Enquiry form and contact details.
+- /find-solution : Interactive solution finder quiz.
+- /blog : Educational articles on websites, automation and business systems.
+- /privacy-policy and /terms : Legal pages.
+
+## Contact
+
+Contact details (email, phone, WhatsApp, social links) are published on /contact and in the site footer. The first consultation is free and can be requested via /contact or /find-solution.
+
+## Content policy
+
+All content is original and factual. Digital Broadways does not publish client testimonials, fabricated statistics, guaranteed rankings or invented contact details.
