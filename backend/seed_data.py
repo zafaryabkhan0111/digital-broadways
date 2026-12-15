@@ -228,7 +228,7 @@ SETTINGS = {
     "tagline": "Build Smarter. Automate Faster. Grow Better.",
     "description": "Digital Broadways builds websites, AI automation and custom business systems for local businesses, startups and growing companies — digital systems that solve real business problems.",
     "email": "zafaryabkhan2025@gmail.com",
-    "phone": "+91 95489 85413",
+    "phone": "+91 9548985313",
     "whatsapp_number": "",
     "whatsapp_message": "Hi Digital Broadways, I want to discuss a project.",
     "location": "Lukcnow, Uttar Pradesh, India",

@@ -5,7 +5,7 @@ mkdir -p "$OUTDIR" /tmp/dumps
 PAIRS="/:index /services:services /solutions:solutions /industries:industries /about:about /blog:blog /projects:projects /contact:contact"
 for k in services:service industries:industry blog:blog; do
   kind=${k%%:*}; pre=${k##*:}
-  for s in $(curl -s "http://localhost:8001/api/$kind" | python3 -c "import sys,json;print(' '.join(i['slug'] for i in json.load(sys.stdin)))"); do
+  for s in $(curl -s "https://digital-broadways.vercel.app/api/$kind" | python3 -c "import sys,json;print(' '.join(i['slug'] for i in json.load(sys.stdin)))"); do
     PAIRS="$PAIRS /$kind/$s:$pre-$s"
   done
 done

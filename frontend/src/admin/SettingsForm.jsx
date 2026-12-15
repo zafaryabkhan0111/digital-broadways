@@ -68,7 +68,7 @@ export default function SettingsForm({ admin }) {
           <h2 className="font-display text-base font-semibold text-white">Contact details</h2>
           <div className="mt-4 grid gap-4 sm:grid-cols-2">
             <div><label className="field-label" htmlFor="s-email">Email</label><input id="s-email" type="email" data-testid="settings-email" className="field" value={form.email} onChange={set("email")} /></div>
-            <div><label className="field-label" htmlFor="s-phone">Phone</label><input id="s-phone" data-testid="settings-phone" className="field" value={form.phone} onChange={set("phone")} placeholder="+91 95489 85413" /></div>
+            <div><label className="field-label" htmlFor="s-phone">Phone</label><input id="s-phone" data-testid="settings-phone" className="field" value={form.phone} onChange={set("phone")} placeholder="+91 9548985313" /></div>
             <div><label className="field-label" htmlFor="s-wa">WhatsApp number (with country code — enables the WhatsApp button)</label><input id="s-wa" data-testid="settings-whatsapp" className="field" value={form.whatsapp_number} onChange={set("whatsapp_number")} placeholder="+91 90000 00000" /></div>
             <div><label className="field-label" htmlFor="s-wam">WhatsApp pre-filled message</label><input id="s-wam" data-testid="settings-whatsapp-message" className="field" value={form.whatsapp_message} onChange={set("whatsapp_message")} /></div>
             <div className="sm:col-span-2"><label className="field-label" htmlFor="s-loc">Location</label><input id="s-loc" data-testid="settings-location" className="field" value={form.location} onChange={set("location")} /></div>

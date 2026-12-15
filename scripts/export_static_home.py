@@ -10,7 +10,7 @@ LOCAL = {"/": "index.html", "/services": "services.html", "/solutions": "solutio
          "/industries": "industries.html", "/about": "about.html", "/blog": "blog.html",
          "/projects": "projects.html", "/contact": "contact.html"}
 for kind, prefix in (("services", "service"), ("industries", "industry"), ("blog", "blog")):
-    for item in json.load(urllib.request.urlopen(f"http://localhost:8001/api/{kind}")):
+    for item in json.load(urllib.request.urlopen(f"https://digital-broadways.vercel.app//api/{kind}")):
         LOCAL[f"/{kind}/{item['slug']}"] = f"{prefix}-{item['slug']}.html"
 
 
@@ -74,7 +74,7 @@ CONTACT_JS = r"""
 })();
 """
 
-faqs = json.load(urllib.request.urlopen("http://localhost:8001/api/faqs"))
+faqs = json.load(urllib.request.urlopen("https://digital-broadways.vercel.app/api/faqs"))
 faq_list = soup.select_one('[data-testid="faq-list"]')
 if faq_list:
     faq_list.clear()
@@ -126,7 +126,7 @@ soup.body.append(script)
 
 form = soup.select_one('[data-testid="contact-form"]')
 if form:
-    settings = json.load(urllib.request.urlopen("http://localhost:8001/api/settings"))
+    settings = json.load(urllib.request.urlopen("https://digital-broadways.vercel.app/api/settings"))
     msg = soup.new_tag("p", attrs={"id": "static-form-msg", "class": "mt-5 text-sm", "hidden": ""})
     form.append(msg)
     form_js = soup.new_tag("script")
